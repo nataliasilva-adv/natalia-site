@@ -1,0 +1,66 @@
+# Painel de publicações (Sveltia CMS) — natalia.adv.br/admin
+# Antes de publicar, substitua USUARIO pelo seu nome de usuário no GitHub.
+backend:
+  name: github
+  repo: nataliasilva-adv/natalia-site
+  branch: main
+  commit_messages:
+    create: "Nova publicação: {{slug}}"
+    update: "Atualiza publicação: {{slug}}"
+    delete: "Remove publicação: {{slug}}"
+
+site_url: https://natalia.adv.br
+display_url: https://natalia.adv.br
+locale: pt
+media_folder: uploads
+public_folder: /uploads
+
+collections:
+  - name: artigos
+    label: Atualidades Jurídicas
+    label_singular: Publicação
+    folder: content/artigos
+    create: true
+    slug: "{{slug}}"
+    identifier_field: titulo
+    summary: "{{data | date('DD/MM/YYYY')}} — {{titulo}}"
+    sortable_fields: [data, titulo, categoria]
+    view_filters:
+      - { label: "Família e Patrimônio", field: categoria, pattern: familia }
+      - { label: "Imóveis e Contratos", field: categoria, pattern: imoveis }
+      - { label: "Agrário e Ambiental", field: categoria, pattern: agrario }
+      - { label: "Legislação e Decisões", field: categoria, pattern: legislacao }
+      - { label: "Rascunhos", field: rascunho, pattern: true }
+    fields:
+      - { label: "Título", name: titulo, widget: string, hint: "Objetivo e claro, de preferência com o termo que as pessoas pesquisam no Google." }
+      - { label: "Data da publicação", name: data, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Data de atualização", name: atualizado, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+      - label: "Categoria"
+        name: categoria
+        widget: select
+        options:
+          - { label: "Família, Sucessões e Patrimônio", value: familia }
+          - { label: "Imóveis, Contratos e Direito Civil", value: imoveis }
+          - { label: "Agrário, Fundiário e Ambiental", value: agrario }
+          - { label: "Legislação e Decisões", value: legislacao }
+      - label: "Formato"
+        name: formato
+        widget: select
+        options: ["Notícia comentada", "Informação jurídica", "Análise", "Informação jurídica e análise"]
+        hint: "Diferencia notícia, informação jurídica e análise profissional."
+      - { label: "Resumo (chamada)", name: resumo, widget: text, hint: "Duas ou três frases. Aparece nos cartões, no Google e no compartilhamento." }
+      - { label: "Imagem de capa (opcional)", name: capa, widget: image, required: false, hint: "Formato horizontal (1600×800). Sem imagem, o site usa a capa padrão da categoria." }
+      - { label: "Texto", name: body, widget: markdown, hint: "Use subtítulos (##). Sugestão: contexto, o que mudou, impactos práticos, análise." }
+      - label: "Legislação e decisões mencionadas"
+        name: legislacao
+        widget: list
+        required: false
+        field: { label: "Item", name: item, widget: string }
+      - label: "Fontes oficiais consultadas"
+        name: fontes
+        widget: list
+        required: false
+        fields:
+          - { label: "Descrição", name: titulo, widget: string }
+          - { label: "Endereço (URL)", name: url, widget: string }
+      - { label: "Rascunho (não publicar)", name: rascunho, widget: boolean, default: false }

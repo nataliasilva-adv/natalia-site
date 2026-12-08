@@ -1,0 +1,17 @@
+{
+  "name": "natalia-site",
+  "version": "1.0.0",
+  "description": "Site institucional natalia.adv.br",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "PREVIEW=1 node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^12.0.2"
+  },
+  "private": true
+}
