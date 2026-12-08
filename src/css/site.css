@@ -110,7 +110,7 @@ p{margin:0 0 1em}
 /* Início — abertura */
 .hero{background:var(--navy);color:#C9D1DC;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(48px,6vw,84px);padding-bottom:clamp(48px,6vw,84px)}
-.hero h1{color:#fff;font-size:clamp(40px,5.4vw,64px);line-height:1.03;max-width:14ch}
+.hero h1{color:#fff;font-family:var(--sans);font-weight:400;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(24px,2.9vw,38px);line-height:1.4;max-width:22ch}
 .hero .lead{color:#C9D1DC}
 .hero .id{font-size:13.5px;color:#AFB9C6;margin-top:30px;letter-spacing:.06em}
 .hero .id b{color:#fff;font-weight:500}
