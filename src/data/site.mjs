@@ -13,7 +13,7 @@ export const SITE = {
   // Atualize quando definir o novo nome de usuário do Instagram
   instagram: 'https://www.instagram.com/nataliaadv.mt/',
   linkedin: 'https://www.linkedin.com/in/natalia-silva-316887229/',
-  frase: 'Assessoria jurídica para a vida pessoal, familiar e empresarial.'
+  frase: 'Assessoria jurídica para a vida pessoal, familiar e empresarial'
 };
 
 SITE.orgLD = {
