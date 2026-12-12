@@ -300,3 +300,11 @@ p{margin:0 0 1em}
 .navy .rural .tags li{background:transparent;border-color:rgba(255,255,255,.22);color:#E4E8EE}
 .navy .more{color:#fff}
 @media(max-width:860px){.rural{grid-template-columns:minmax(0,1fr)}}
+
+/* Destaques e perguntas frequentes dentro dos artigos */
+.prose .destaque{margin:2em 0;padding:26px 28px 10px;background:var(--gray);border-top:2px solid var(--gold)}
+.prose .destaque h2{margin:0 0 14px;font-size:clamp(22px,2.4vw,26px)}
+.prose .destaque ul{padding-left:1.1em}
+.prose .destaque li{margin-bottom:.7em}
+.prose .faq-art{margin:1em 0 2em}
+.prose .faq-art summary{font-size:clamp(18px,1.9vw,20px);padding:18px 40px 18px 0}
