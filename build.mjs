@@ -214,7 +214,7 @@ for (const p of posts) {
    ${p.legislacao?.length ? `<p><strong>Legislação e atos mencionados:</strong> ${p.legislacao.map(esc).join('; ')}.</p>` : ''}
    ${p.fontes?.length ? `<ul>${p.fontes.map((f) => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a></li>`).join('')}</ul>` : ''}
   </section>` : ''}
-  <div class="author"><img src="${L('img/natalia-perfil-480.webp')}" alt="Natalia da Silva Cirilo Dias" width="72" height="72" loading="lazy"><div><b>${esc(SITE.nome)}</b><span>Advogada · OAB/MT ${SITE.oab} · ${esc(SITE.cidade)}</span></div></div>
+  <div class="author"><span class="amark"><img src="${L('img/mono-navy.svg')}" alt="" width="44" height="44"></span><div><b>${esc(SITE.nome)}</b><span>Advogada · OAB/MT ${SITE.oab} · ${esc(SITE.cidade)}</span></div></div>
   <p class="notice">Este conteúdo tem caráter exclusivamente informativo e reflete a legislação e os atos normativos vigentes na data da publicação. Não constitui orientação para casos concretos, que dependem de análise individual.</p>
  </article>
  <aside><div class="box">

@@ -26,9 +26,9 @@ collections:
     summary: "{{data | date('DD/MM/YYYY')}} — {{titulo}}"
     sortable_fields: [data, titulo, categoria]
     view_filters:
-      - { label: "Família e Patrimônio", field: categoria, pattern: familia }
-      - { label: "Imóveis e Contratos", field: categoria, pattern: imoveis }
-      - { label: "Agrário e Ambiental", field: categoria, pattern: agrario }
+      - { label: "Família, Sucessões e Patrimônio", field: categoria, pattern: familia }
+      - { label: "Imóveis, Contratos e Direito Civil", field: categoria, pattern: imoveis }
+      - { label: "Agrário, Fundiário e Ambiental", field: categoria, pattern: agrario }
       - { label: "Legislação e Decisões", field: categoria, pattern: legislacao }
       - { label: "Rascunhos", field: rascunho, pattern: true }
     fields:

@@ -112,8 +112,6 @@ export const card = (p, L, { CATS, fmtDate, coverOf, esc }) => `<a class="post" 
 const passos = (light = false) => `<ol class="steps">${PASSOS.map((s, i) => `<li><b>${i + 1}</b><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('')}</ol>`;
 const phead = (L, crumb, h1, lead) => `<header class="phead"><div class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="${L('')}">Início</a><span>/</span>${crumb}</nav><h1>${h1}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div></header>`;
 const ctaBand = (L, ctx) => `<section class="band navy"><div class="wrap cta"><div><h2>Vamos conversar sobre a sua situação?</h2></div><div class="btns" style="margin:0"><a class="btn gold" href="${ctx.waLink()}" target="_blank" rel="noopener">${ctx.ICON.wa}Conversar pelo WhatsApp</a><a class="btn ghost" href="${L('contato/')}">Outros canais</a></div></div></section>`;
-const photo = (L, name, alt, eager = false) => `<picture><source type="image/webp" srcset="${L(`img/${name}-480.webp`)} 480w, ${L(`img/${name}-960.webp`)} 960w" sizes="(max-width:760px) 80vw, 420px"><img src="${L(`img/${name}-960.jpg`)}" alt="${alt}" width="960" height="1280"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}></picture>`;
-
 const faqLD = () => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.flatMap((g) => g.itens.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } }))) });
 
 // ---------- páginas ----------
@@ -129,7 +127,7 @@ export const PAGES = [
   <div class="btns"><a class="btn gold" href="${L('atuacao/')}">Conheça a atuação</a><a class="btn ghost" href="${ctx.waLink()}" target="_blank" rel="noopener">${ctx.ICON.wa}Fale pelo WhatsApp</a></div>
   <p class="id"><b>${SITE.nome}</b> · Advogada · OAB/MT ${SITE.oab} · ${SITE.cidade}</p>
  </div>
- <div class="portrait">${photo(L, 'natalia-perfil', 'Natalia da Silva Cirilo Dias, advogada', true)}</div>
+ <div class="hero-mark" aria-hidden="true"><img src="${L('img/mono-white.svg')}" alt="" width="300" height="300"></div>
 </div></section>
 
 <section class="band gray" id="atuacao"><div class="wrap">

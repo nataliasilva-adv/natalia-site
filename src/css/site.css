@@ -114,10 +114,10 @@ p{margin:0 0 1em}
 .hero .lead{color:#C9D1DC}
 .hero .id{font-size:13.5px;color:#AFB9C6;margin-top:30px;letter-spacing:.06em}
 .hero .id b{color:#fff;font-weight:500}
-.portrait{position:relative;justify-self:end;width:min(100%,420px);margin:0 18px 18px 0}
-.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold)}
-.portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%}
-@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{justify-self:start;width:min(82%,340px);order:-1}}
+.hero-mark{justify-self:end;display:grid;place-items:center;width:min(100%,360px);aspect-ratio:1;border:1px solid rgba(182,161,125,.55);position:relative}
+.hero-mark::before{content:"";position:absolute;inset:14px;border:1px solid rgba(182,161,125,.22)}
+.hero-mark img{width:62%;height:auto;opacity:.92}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero-mark{display:none}}
 
 /* Ciclo do patrimônio */
 .hero .lead{max-width:34ch}
@@ -238,7 +238,7 @@ p{margin:0 0 1em}
 .refs li{margin-bottom:6px;overflow-wrap:anywhere}
 .notice{margin-top:24px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
 .author{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:center;margin-top:36px;padding:22px;border:1px solid var(--line)}
-.author img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 18%}
+.author .amark{width:72px;height:72px;border-radius:50%;background:var(--gray);display:grid;place-items:center}.author .amark img{width:44px;height:44px}
 .author b{display:block;color:var(--navy);font:500 21px/1.2 var(--serif)}
 .author span{font-size:14px;color:var(--muted)}
 
